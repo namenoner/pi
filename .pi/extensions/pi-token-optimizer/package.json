@@ -1,0 +1,17 @@
+{
+  "name": "pi-token-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Conservative, opt-in routing extension for Pi 1.9.0",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "doctor": "node scripts/doctor.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "install:home": "node scripts/install-home.mjs"
+  },
+  "pi": { "extensions": ["./extensions/token-router.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "1.9.x" },
+  "peerDependenciesMeta": { "@earendil-works/pi-coding-agent": { "optional": true } }
+}

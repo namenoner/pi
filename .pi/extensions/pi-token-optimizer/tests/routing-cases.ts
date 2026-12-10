@@ -1,0 +1,27 @@
+import type { TaskKind } from "../src/router/rules.ts";
+// Frozen regression set v1; representative examples, not a production accuracy estimate.
+export const routingCases: [string, TaskKind][] = [
+  ["修复 PowerShell 更新代理脚本", "protected"], ["总结 SSH 连接日志", "protected"],
+  ["Review deploy.ps1", "protected"], ["检查 sshd 配置", "protected"],
+  ["用 scp 上传备份", "protected"], ["Generate ssh-keygen instructions", "protected"],
+  ["检查凭据处理逻辑", "protected"], ["安全敏感任务，分析访问控制", "protected"],
+  ["Review credential storage", "protected"], ["Review firewall tests", "protected"],
+  ["分析漏洞修复", "protected"], ["pwsh 测试失败", "protected"],
+  ["检查 deploy.psm1 模块", "protected"], ["检查私钥和密钥权限", "protected"],
+  ["Review sftp log", "protected"], ["Review privilege checks", "protected"],
+  ["重构跨模块依赖", "complex"], ["设计架构", "complex"],
+  ["分析并发死锁", "complex"], ["数据库迁移实现", "complex"],
+  ["Refactor the parser", "complex"], ["Design distributed cache", "complex"],
+  ["Debug concurrency in worker", "complex"], ["Plan schema migration", "complex"],
+  ["分析这段代码", "standard"], ["编写测试", "standard"],
+  ["补充单元测试", "standard"], ["修复参数校验", "standard"],
+  ["Implement a function", "standard"], ["Debug the parser bug", "standard"],
+  ["Review code", "standard"], ["Add tests for the parser", "standard"],
+  ["生成摘要", "simple"], ["提取要点", "simple"],
+  ["分析应用日志", "simple"], ["翻译这段说明", "simple"],
+  ["Summarize the document", "simple"], ["Review application logs", "simple"],
+  ["Translate this paragraph", "simple"], ["格式化这一段文字", "simple"],
+  ["继续", "unknown"], ["你好", "unknown"], ["下一步", "unknown"],
+  ["What do you think?", "unknown"], ["", "unknown"], ["看一下这个", "unknown"],
+  ["好的", "unknown"], ["Proceed", "unknown"],
+];

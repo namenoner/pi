@@ -1,0 +1,8 @@
+{
+  "provider": "github-copilot",
+  "models": {
+    "complex": "claude-sonnet-5.5",
+    "standard": "gemini-4-argon",
+    "simple": "gemini-3.8-flash"
+  }
+}
